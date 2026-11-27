@@ -1,0 +1,17 @@
+# KHOA / QUYEN TRUY CAP Google - tuyet doi khong dua len GitHub
+credentials.json
+token.json
+client_secret*.json
+
+# Du lieu chung tu (thong tin cong ty) va ket qua tach
+Data/
+Tách/
+*.pdf
+*.xlsx
+
+# File build / tam
+dist/
+build/
+*.spec
+__pycache__/
+*.pyc

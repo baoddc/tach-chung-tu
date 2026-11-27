@@ -1,0 +1,31 @@
+HUONG DAN DAY KET QUA LEN GOOGLE DRIVE (lam 1 lan)
+Cong cu tach chung tu - Copyright (c) 2026 Mr.Storm and contributors
+
+Chuong trinh can file "credentials.json" (khoa OAuth cua Google) dat CANH tach.exe (hoac tach_pdf.py).
+
+A. Tao credentials.json (khoang 10 phut, chi lam 1 lan)
+ 1. Vao https://console.cloud.google.com/ , dang nhap tai khoan Google se dung de luu file.
+ 2. Tao Project moi (ten bat ky, vd "Tach chung tu").
+ 3. Menu "APIs & Services" > "Library" > tim "Google Drive API" > Enable.
+ 4. "APIs & Services" > "OAuth consent screen":
+      - User type: External > dien ten ung dung, email > Save.
+      - Muc "Test users" (Audience): them email Google cua nguoi se dung chuong trinh.
+ 5. "APIs & Services" > "Credentials" > "Create credentials" > "OAuth client ID":
+      - Application type: Desktop app > Create.
+      - Bam "Download JSON", doi ten file thanh credentials.json, chep canh tach.exe.
+
+B. Lan chay dau
+ - Tra loi "y" o cau "Day ket qua len Google Drive khong?" va dan link thu muc Drive
+   (mo thu muc tren drive.google.com, copy dia chi tren thanh trinh duyet).
+ - Trinh duyet tu mo de dang nhap Google. Neu bao "Google chua xac minh ung dung nay":
+   bam "Nang cao" > "Di toi ... (khong an toan)" > Cho phep. (Ung dung do chinh ban tao nen an toan.)
+ - Sau do chuong trinh luu "token.json" canh tach.exe; cac lan sau khong can dang nhap lai.
+
+C. Ket qua tren Drive
+ - Trong thu muc ban dan, chuong trinh tao thu muc trung ten voi "Folder dich", ben trong co NK, PX, bao-cao.txt.
+ - Chay lai: file da co tren Drive se bo qua (chi day file moi), bao-cao.txt duoc cap nhat.
+ - Neu mat mang giua chung: ket qua van nguyen tren may, chay lai de day tiep.
+
+LUU Y BAO MAT
+ - KHONG gui token.json cho nguoi khac (no cho phep truy cap Drive cua ban).
+ - Moi nguoi dung nen tu dang nhap Google cua minh (xoa token.json neu doi tai khoan).
